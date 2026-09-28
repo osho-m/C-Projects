@@ -26,3 +26,15 @@ The converter has a space in its filename; quote it when compiling from a shell:
 gcc "Unit Converter.c" -o unit-converter
 ./unit-converter
 ```
+
+## Using the programs
+
+`Calculator.c` expects a value, an operator, and a second value on one line. For example, entering `3 ^ 4` exercises the exponentiation path; the other documented arithmetic operators are `+`, `-`, `*`, and `/`.
+
+`Unit Converter.c` first accepts one uppercase category letter:
+
+- `T` for Fahrenheit/Celsius conversions;
+- `C` for USD-to-Euro, JPY, or RMB examples; and
+- `M` for ounces-to-pounds or grams-to-pounds examples.
+
+After choosing a category, follow the numbered prompt shown by the program and enter an integer value.
