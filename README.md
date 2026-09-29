@@ -38,3 +38,9 @@ gcc "Unit Converter.c" -o unit-converter
 - `M` for ounces-to-pounds or grams-to-pounds examples.
 
 After choosing a category, follow the numbered prompt shown by the program and enter an integer value.
+
+## Notes and limitations
+
+- Currency rates in `Unit Converter.c` are fixed constants in the source. They are useful for practicing control flow, not for current exchange-rate calculations.
+- The converter reads whole-number inputs, while several conversion results are printed as floating-point values.
+- These examples keep validation deliberately minimal. In particular, users should avoid division by zero in the calculator and follow the prompts' expected input format.
