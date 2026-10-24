@@ -13,7 +13,7 @@ Each program handles one calculation and exits. Run it again to try another inpu
 
 ## Build and run
 
-Use any C compiler. The calculator calls `pow` from the math library, so link it with `-lm` on toolchains that require it:
+Build the programs separately because each source file defines its own `main`. The following commands use GCC in a Unix shell. Keep `-lm` after the calculator source so the linker can resolve `pow` and `sqrt`.
 
 ```bash
 gcc Calculator.c -lm -o calculator
@@ -26,6 +26,8 @@ The converter has a space in its filename; quote it when compiling from a shell:
 gcc "Unit Converter.c" -o unit-converter
 ./unit-converter
 ```
+
+For a quick check, run `printf '3 ^ 4\n' | ./calculator`. The result should be 81. The [console checks](docs/console-checks.md) cover fractional inputs, unsupported operators and unit conversions.
 
 ## Using the programs
 
